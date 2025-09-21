@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squeezing Sushi - 模拟经营游戏</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 背景音乐 -->
+    <audio id="backgroundMusic" loop>
+        <source src="Squeezing Sushi/music_1.mp4.m4a" type="audio/mp4">
+        <source src="Squeezing Sushi/music_1.mp4.m4a" type="audio/mpeg">
+        您的浏览器不支持音频播放。
+    </audio>
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <img src="Squeezing Sushi/美术资源/Squeezing.png.png" alt="Squeezing Sushi" class="game-logo">
+            <div class="music-controls">
+                <button id="musicToggle" class="btn btn-secondary music-btn">🎵 音乐</button>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <section class="top-row">
+                <div class="box" id="customer-need">
+                    <h3>顾客要求</h3>
+                    <div id="needs-list" class="needs-list"></div>
+                    <button id="btn-new" class="btn btn-primary">Start</button>
+                </div>
+                <div class="box" id="customer-box">
+                    <h3>顾客</h3>
+                    <p id="tip">点击食材制作寿司，捏完成手握</p>
+                </div>
+                <div class="box score-board">
+                    <div class="score-item">
+                        <span>⏱️ 秒表</span>
+                        <span id="timer">120</span>s
+                    </div>
+                    <div class="score-item">
+                        <span>🎯 目标</span>
+                        <span id="target">160</span>
+                    </div>
+                    <div class="score-item">
+                        <span>💰 金额</span>
+                        <span id="money">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span>📦 订单: </span>
+                        <span id="level">∞</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tray-row">
+                <div class="tray" id="tray">
+                    <h3>餐盘</h3>
+                </div>
+            </section>
+
+            <section class="bottom-row">
+                <div class="ingredients">
+                    <button class="btn ingredient" id="rice"></button>
+                    <button class="btn ingredient" id="salmon"></button>
+                    <button class="btn ingredient" id="caviar"></button>
+                    <button class="btn ingredient" id="seaweed"></button>
+                    <button class="btn btn-secondary" id="pinch">
+                        <span class="action-text">Squeezing</span>
+                    </button>
+                    <button class="btn btn-secondary" id="repeat">
+                        <span class="action-text">Repeat</span>
+                    </button>
+                </div>
+                <div class="quick">
+                    <button class="btn btn-primary" id="pickle">
+                        <span class="price-tag">+4</span>
+                    </button>
+                    <button class="btn btn-primary" id="miso">
+                        <span class="price-tag">+3</span>
+                    </button>
+                    <button class="btn btn-success" id="serve">
+                        <span class="action-text">Serving Dishes</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+        <!-- Squeezing 提示 -->
+        <div id="squeeze-label" class="squeeze-label" style="display:none;">Squeezing...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
